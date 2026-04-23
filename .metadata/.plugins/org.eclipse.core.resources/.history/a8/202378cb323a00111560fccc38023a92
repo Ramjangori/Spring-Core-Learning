@@ -1,0 +1,12 @@
+package com.gori;
+
+import org.springframework.context.annotation.Bean;
+
+
+public class Configuration {
+  @Bean
+  public Repository repo() {
+	   Repository r = new Repository();
+	   return r;
+  }
+}

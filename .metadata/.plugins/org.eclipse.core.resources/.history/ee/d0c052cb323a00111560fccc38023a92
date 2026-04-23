@@ -1,0 +1,8 @@
+package com.gori;
+
+public class Configuration {
+  public Repository repo() {
+	   Repository r = new Repository();
+	   return r;
+  }
+}
