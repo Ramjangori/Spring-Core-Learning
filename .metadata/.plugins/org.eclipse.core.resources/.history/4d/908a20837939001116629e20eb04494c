@@ -1,8 +1,0 @@
-package firstSpringProject;
-
-public class Demo1 {
-   private int id;
-   public Demo1() {
-	   super();
-   }
-}
