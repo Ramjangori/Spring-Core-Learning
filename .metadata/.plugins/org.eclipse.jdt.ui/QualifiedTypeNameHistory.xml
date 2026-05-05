@@ -7,4 +7,8 @@
     <fullyQualifiedTypeName name="org.springframework.beans.factory.annotation.Autowired"/>
     <fullyQualifiedTypeName name="org.springframework.context.annotation.AnnotationConfigApplicationContext"/>
     <fullyQualifiedTypeName name="com.gori.Service"/>
+    <fullyQualifiedTypeName name="com.ramjan.RegexSoftwareServicess"/>
+    <fullyQualifiedTypeName name="com.ramjan.Course"/>
+    <fullyQualifiedTypeName name="com.ramjan.MernStack"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Id"/>
 </qualifiedTypeNameHistroy>
